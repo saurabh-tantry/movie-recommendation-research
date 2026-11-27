@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite it using the metadata below."
+title: "Comparing Collaborative Filtering and Content-Aware Movie Recommendation: Ranking Accuracy, Popularity Bias, and Catalogue Coverage"
+type: software
+authors:
+  - family-names: Tantry
+    given-names: Saurabh
+    orcid: "https://orcid.org/0009-0005-9001-1292"
+repository-code: "https://github.com/saurabh-tantry/movie-recommendation-research"
+keywords:
+  - recommender systems
+  - movie recommendation
+  - collaborative filtering
+  - matrix factorisation
+  - neural collaborative filtering
+  - semantic embeddings
+  - popularity bias
+  - catalogue coverage

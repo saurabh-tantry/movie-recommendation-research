@@ -1,0 +1,14 @@
+# Original research environment: Python 3.12.1
+
+numpy==2.4.4
+pandas==2.2.3
+torch==2.6.0
+scipy
+matplotlib
+sentence-transformers
+requests
+urllib3
+python-dotenv
+ipython
+ipykernel
+jupyterlab
